@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://conorosheafitness.com/articles.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -142,6 +142,12 @@
   <url>
     <loc>https://conorosheafitness.com/articles/are-you-feeling-back-pain-or-just.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://conorosheafitness.com/articles/your-disc-is-one-ingredient.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
